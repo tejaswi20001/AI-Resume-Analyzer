@@ -1,0 +1,28 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+
+  background: linear-gradient(90deg, #020617, #0f172a); /* transparent glass */
+  backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.navbar h2 {
+  color: #6366f1;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-btn {
+  background: #6366f1;
+  color: white;
+}
+.nav-user {
+  display: flex;
+  align-items: center;
+  color: #6366f1;
+  font-weight: 600;
+  gap: 10px;
+  letter-spacing: 0.5px;
+}
